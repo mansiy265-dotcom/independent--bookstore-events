@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A responsive Independent Bookstore Events Page built with HTML, CSS, and Vanilla JavaScript." />
+  <title>Independent Bookstore Events Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="BookNest Events home">
+        <span class="brand-icon" aria-hidden="true">📚</span>
+        <span>BookNest Events</span>
+      </a>
+
+      <ul class="nav-menu" aria-label="Main menu">
+        <li><a href="#events">Events</a></li>
+        <li><a href="#search">Search</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Independent Bookstore Community</p>
+        <h1 id="hero-title">Manage bookstore events with clarity and speed.</h1>
+        <p class="hero-text">
+          Discover book launches, author sessions, reading clubs, workshops, and literary gatherings across cities.
+        </p>
+        <div class="hero-actions">
+          <a href="#events" class="primary-link">Browse Events</a>
+          <a href="#search" class="secondary-link">Search Now</a>
+        </div>
+      </div>
+
+      <aside class="hero-panel" aria-label="Event summary">
+        <div class="panel-card">
+          <span class="panel-label">Live Events</span>
+          <strong>06+</strong>
+          <p>Curated bookstore programs available for visitors.</p>
+        </div>
+        <div class="panel-card">
+          <span class="panel-label">Status</span>
+          <strong>Active</strong>
+          <p>Instant search, loading state, and empty state supported.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="search" class="search-section" aria-labelledby="search-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Smart Search</p>
+        <h2 id="search-heading">Find an event</h2>
+      </div>
+
+      <form class="search-form" aria-label="Search bookstore events" novalidate>
+        <div class="input-group">
+          <label for="searchInput">Search by title or location</label>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Example: Delhi, Book Launch, Poetry..."
+            autocomplete="off"
+            aria-describedby="searchError"
+          />
+          <p id="searchError" class="error-message" aria-live="polite"></p>
+        </div>
+
+        <button id="clearButton" class="clear-button" type="button" aria-label="Clear search results">
+          Clear Search
+        </button>
+      </form>
+    </section>
+
+    <section id="events" class="events-section" aria-labelledby="events-heading">
+      <div class="section-heading events-heading-row">
+        <div>
+          <p class="eyebrow">Upcoming Schedule</p>
+          <h2 id="events-heading">Bookstore Events</h2>
+        </div>
+        <p id="resultCount" class="result-count" aria-live="polite"></p>
+      </div>
+
+      <div id="loader" class="loader-wrapper" role="status" aria-live="polite">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Loading events...</p>
+      </div>
+
+      <div id="eventsGrid" class="events-grid" aria-label="Event cards"></div>
+
+      <div id="emptyState" class="empty-state" hidden>
+        <div class="empty-icon" aria-hidden="true">🔎</div>
+        <h3>No Data Found</h3>
+        <p>No event matched your search. Try a different title or location.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div>
+      <strong>BookNest Events</strong>
+      <p>Independent Bookstore Events Page</p>
+    </div>
+    <p>&copy; 2026 BookNest Events. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
